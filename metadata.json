@@ -1,0 +1,6 @@
+{
+  "name": "Movie Recap Generator",
+  "description": "Auto Movie Recap workflow: select/upload videos, translate/generate script in Burmese language, register cinematic voiceovers to customized MP4 downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
